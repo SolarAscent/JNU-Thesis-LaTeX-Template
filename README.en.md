@@ -155,4 +155,4 @@ Thanks to Jinan University's official Word thesis template, and to prior work �
 
 ## License
 
-Released under [GPL‑3.0](LICENSE). The Jinan University seal, name and related marks are property of Jinan University and are intended solely for JNU students writing their theses.
+The LaTeX template remains under [GPL‑3.0](LICENSE). Original text by SolarAscent in the English and Chinese READMEs is licensed under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE-DOCS). The Jinan University seal, name and related marks are property of Jinan University and are intended solely for JNU students writing their theses.

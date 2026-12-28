@@ -176,4 +176,4 @@ English abstract……
 
 ## 许可
 
-本项目以 [GPL‑3.0](LICENSE) 许可发布。校徽、校名等暨南大学相关标识版权归暨南大学所有，仅供本校学生撰写毕业论文使用。
+LaTeX 模板按 [GPL‑3.0](LICENSE) 发布。中英文 README 中由 SolarAscent 独立撰写的内容采用 [MIT + NO CLAUDE (MITNC-1.0)](LICENSE-DOCS)。校徽、校名等暨南大学相关标识版权归暨南大学所有，仅供本校学生撰写毕业论文使用。
